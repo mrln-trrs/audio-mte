@@ -44,3 +44,7 @@ $RECYCLE.BIN/
 # pero sin los ejecutables dentro.
 bin/*
 !bin/.gitkeep
+# --- CMake ---
+build/
+out/
+CMakeUserPresets.json
